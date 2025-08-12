@@ -1,0 +1,21 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff !important; /* Force background to white */
+}
+
+#root {
+  background-color: #ffffff !important;
+ 
+}
+
+
+.register-container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  border: 1px solid #ddd;
+}
